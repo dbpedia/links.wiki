@@ -229,7 +229,7 @@ For the full file you can go [here](https://github.com/dbpedia/links/blob/master
 # Automated process
 An automated process will release monthly all current links within the DBpedia-Links dataset. The releases can be found [here](http://downloads.dbpedia.org/links/) just the monthly release you want. 
 
-The script can be found [here](https://github.com/dbpedia/links/blob/master/tools/scripts/link-release.sh). Please note that the `origin` and `backup` folder path should be defined based on where the git repository is cloned into, as the origin and where the backups should be stored, as the backup. 
+The script can be found [here](https://github.com/dbpedia/links/blob/master/tools/scripts/link-release.sh). Please note that the `origin` and `backup` folder path should be defined based on where the git repository is cloned into, as the origin and where the backups should be stored, as the backup. Also define the path for where the release should be placed public, this is done via a soft-link. 
 
 Furthermore if you want to execute the script over the `unclaimed` folder you can use the out-commented part of the script. 
 
