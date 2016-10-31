@@ -111,7 +111,9 @@ If you just have the link file, you can submit it to the appropriate folder. The
 You can submit XML configurations for SILK or LIMES, for SILK examples take a look at [www.geonames.org/link-specs](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/www.geonames.org/link-specs)
 
 ##scripts/
-This folder should contain a simple script that generates the link file. We are using command-line linux in order to run it. Therefore **bash** would be greatly preferred
+This folder should contain a simple script that generates the link file. We are using command-line linux in order to run it. Therefore **bash** would be greatly preferred.
+
+Furthermore, if your linkset generation needs to download more the 1GB of data, please contact the maintainer.
 
 **Examples:**
 
