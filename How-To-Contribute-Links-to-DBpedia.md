@@ -73,14 +73,14 @@ Here is a detailed **example**:
     dbp:endpoint "http://example.org/sparql" ;
     dbp:constructquery "CONSTRUCT {?b <http://www.w3.org/2002/07/owl#sameAs> ?o} where { ?o <http://www.w3.org/2002/07/owl#sameAs> ?b. FILTER(REGEX(STR(?b),’http://dbpedia.org’)) }" ;
     dbp:ntriplefilelocation <links.nt> ;
-dbp:approvedPatch <patches/pat_1/patch.ttl> ;
-dbp:approvedPatch <patches/pat_2/patch.ttl> ;
-dbp:optionalPatch <patches/opt/unofficial.ttl> ;
-dbp:outputFile <out.nt> ;
-dbp:updateFrequenceInDays "10" ;
-dct:author ex:dave-horn ;
-dct:description "These links link DBpedia with the RichData dataset." ;
-dct:license <http://creativecommons.org/publicdomain/zero/1.0/ > .
+    dbp:approvedPatch <patches/pat_1/patch.ttl> ;
+    dbp:approvedPatch <patches/pat_2/patch.ttl> ;
+    dbp:optionalPatch <patches/opt/unofficial.ttl> ;
+    dbp:outputFile <out.nt> ;
+    dbp:updateFrequenceInDays "10" ;
+    dct:author ex:dave-horn ;
+    dct:description "These links link DBpedia with the RichData dataset." ;
+    dct:license <http://creativecommons.org/publicdomain/zero/1.0/ > .
 ```
 
 ## name_links.nt
