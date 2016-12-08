@@ -78,6 +78,7 @@ Here is a detailed **example**:
     dbp:optionalPatch <patches/opt/unofficial.ttl> ;
     dbp:outputFile <out.nt> ;
     dbp:updateFrequenceInDays "10" ;
+    void:objectsTarget <http://example.org/> ;
     dct:author ex:dave-horn ;
     dct:description "These links link DBpedia with the RichData dataset." ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/ > .
