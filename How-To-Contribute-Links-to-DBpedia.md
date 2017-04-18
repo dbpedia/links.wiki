@@ -40,13 +40,13 @@ Please do a GitHub pull request to allow us to check your contribution.
     ..* e.g., as in the [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/amsterdammuseum/metadata.ttl 
 ) of the [Amsterdam Museum](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/amsterdammuseum/) entry. 
     * submits the links file along with the contribution (If the linkset is supplied via a download link, then the link should be provided in the **metadata** file)
-     ..* e.g., as in the [metadata file](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu/metadata.ttl) of the [EUNIS entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu)
+       * e.g., as in the [metadata file](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu/metadata.ttl) of the [EUNIS entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu)
     * a script which can be used to re-generate the linkset (a script will usually download and unpack the files, but in some cases a script could implement a more advanced logic for generation of the links. Typically a **bash** script)
-    ..* e.g., as the shell script under the [scripts directory](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/gadm.geovocab.org/scripts) of the [GADM entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/gadm.geovocab.org) 
+      * e.g., as the shell script under the [scripts directory](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/gadm.geovocab.org/scripts) of the [GADM entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/gadm.geovocab.org) 
     * a **SPARQL** endpoint from where they can be retrieved. In this scenario, the user should provide a SPARQL endpoint and a **CONSTRUCT** query within the metadata file
-    ..* e.g., as in the [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/metadata.ttl) of the [data.camera.it entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/)
+      * e.g., as in the [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/metadata.ttl) of the [data.camera.it entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/)
     * a **patch** which provides all needed update information
-    ..* e.g., as the patch.ttl file under the [patch1 directory](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/patches/patch1) of the [data.camera.it entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/)   
+      * e.g., as the patch.ttl file under the [patch1 directory](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/patches/patch1) of the [data.camera.it entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/)   
 ## Contribution Structure
 
 Within in folder mentioned in 2. please adhere to the following structure:
