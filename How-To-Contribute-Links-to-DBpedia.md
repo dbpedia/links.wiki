@@ -37,7 +37,7 @@ Please do a GitHub pull request to allow us to check your contribution.
     * `lobid.org` - `links/xxx.dbpedia.org/de/lobid.org`
 3. Submit the links. Please note that in this repo you can submit one of the following:
     * a download link to a dump with the links (**N-Triples**, **one** triple per line, DBpedia URL as **subject**, if larger then 200.000 triples ~20MB, use bzip2 compression) 
-    ..* e.g., as in the [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/amsterdammuseum/metadata.ttl 
+      * e.g., as in the [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/amsterdammuseum/metadata.ttl 
 ) of the [Amsterdam Museum](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/amsterdammuseum/) entry. 
     * submits the links file along with the contribution (If the linkset is supplied via a download link, then the link should be provided in the **metadata** file)
        * e.g., as in the [metadata file](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu/metadata.ttl) of the [EUNIS entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu)
