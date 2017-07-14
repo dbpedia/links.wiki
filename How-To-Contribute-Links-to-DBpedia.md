@@ -36,18 +36,19 @@ Please do a GitHub pull request to allow us to check your contribution.
     * `lobid.org` - `links/dbpedia.org/lobid.org`
     * `lobid.org` - `links/xxx.dbpedia.org/de/lobid.org`
 3. Submit the links. Please note that in this repo you can submit one of the following:
-    * a download link to a dump with the links (**N-Triples**, **one** triple per line, DBpedia URL as **subject**; if larger then 200.000 triples ~20MB, use bzip2 compression) 
+    * a download link to a dump with the links (**N-Triples**, **one** triple per line, DBpedia URL as **subject**; if larger then 200.000 triples ~20MB, use bzip2 compression). The link should be provided in the **metadata** file 
       * e.g., as in the [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/amsterdammuseum/metadata.ttl 
 ) of the [Amsterdam Museum](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/amsteramsterdammuseum/) 
-    * a script which can be used to re-generate the linkset (a script will usually download and unpack the files, but in some cases a script could implement a more advanced logic for generation of the links. Typically a **bash** script)
+    * a script which is used to re-generate the linkset (a script will usually download and unpack the files, but in some cases a script could implement a more advanced logic for generation of the links. Typically it is a **bash** script)
       * e.g., as the shell script under the [scripts directory](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/gadm.geovocab.org/scripts) of the [GADM entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/gadm.geovocab.org) 
     * a **SPARQL** endpoint from where they can be retrieved. In this scenario, the user should provide a SPARQL endpoint and a **CONSTRUCT** query within the metadata file
       * e.g., as in the [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/metadata.ttl) of the [data.camera.it entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/)
     * a **patch** which provides all needed update information
       * e.g., as the patch.ttl file under the [patch1 directory](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/patches/patch1) of the [data.camera.it entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/)  
-    * the links are submitted file along with the contribution (If the linkset is supplied via a download link, then the link should be provided in the **metadata** file)
+    * the links file is submitted with the contribution. 
        * e.g., as in the [metadata file](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu/metadata.ttl) of the [EUNIS entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu)
-       * you can also provide multiple linksets per contribution, see, e.g., the [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/www4.wiwiss.fu-berlin.de/metadata.ttl) of the [www4.wiwiss.fu-berlin.de entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/www4.wiwiss.fu-berlin.de/) 
+       * As the links here are static, this form of contribution is *not* recommended  
+    * you can also provide multiple linksets per contribution, see, e.g., the [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/www4.wiwiss.fu-berlin.de/metadata.ttl) of the [www4.wiwiss.fu-berlin.de entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/www4.wiwiss.fu-berlin.de/) 
 ## Contribution Structure
 
 Within in folder mentioned in 2. please adhere to the following structure:
@@ -90,7 +91,7 @@ Here is a detailed **example**:
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/ > .
 ```
 
-## name_links.nt
+## <name>_links.nt
 If you just have the link file, you can submit it to the appropriate folder. The file must:
 * be in [N-Triples format](http://www.w3.org/TR/n-triples/)
 * have the DBpedia IRI as **subject**
