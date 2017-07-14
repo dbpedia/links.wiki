@@ -44,10 +44,13 @@ Please do a GitHub pull request to allow us to check your contribution.
     * a **SPARQL** endpoint from where they can be retrieved. In this scenario, the user should provide a SPARQL endpoint and a **CONSTRUCT** query within the metadata file
       * e.g., as in the [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/metadata.ttl) of the [data.camera.it entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/)
     * a **patch** which provides all needed update information
-      * e.g., as the patch.ttl file under the [patch1 directory](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/patches/patch1) of the [data.camera.it entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/)  
+      * e.g., as the patch.ttl file under the [patch1 directory](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/patches/patch1) of the [data.camera.it entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/)
+    * an XML configuration file for SILK or LIMES
+      *  e.g., SILK examples take a look at [link specs](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/www.geonames.org/link-specs) of the [geonames entry] (https://github.com/dbpedia/links/tree/master/links/dbpedia.org/www.geonames.org/)
+  
     * the links file is submitted with the contribution. 
        * e.g., as in the [metadata file](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu/metadata.ttl) of the [EUNIS entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu)
-       * As the links here are static, this form of contribution is *not* recommended  
+       * As the links here are static, this form of contribution is *discouraged*  
     * you can also provide multiple linksets per contribution, see, e.g., the [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/www4.wiwiss.fu-berlin.de/metadata.ttl) of the [www4.wiwiss.fu-berlin.de entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/www4.wiwiss.fu-berlin.de/) 
 ## Contribution Structure
 
