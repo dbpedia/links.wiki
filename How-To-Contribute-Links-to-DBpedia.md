@@ -38,7 +38,7 @@ Please do a GitHub pull request to allow us to check your contribution.
 3. Submit the links. Please note that in this repo you can submit one of the following:
     * a download link to a dump with the links (**N-Triples**, **one** triple per line, DBpedia URL as **subject**; if larger then 200.000 triples ~20MB, use bzip2 compression) 
       * e.g., as in the [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/amsterdammuseum/metadata.ttl 
-) of the [Amsterdam Museum](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/amste 
+) of the [Amsterdam Museum](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/amsteramsterdammuseum/) 
     * a script which can be used to re-generate the linkset (a script will usually download and unpack the files, but in some cases a script could implement a more advanced logic for generation of the links. Typically a **bash** script)
       * e.g., as the shell script under the [scripts directory](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/gadm.geovocab.org/scripts) of the [GADM entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/gadm.geovocab.org) 
     * a **SPARQL** endpoint from where they can be retrieved. In this scenario, the user should provide a SPARQL endpoint and a **CONSTRUCT** query within the metadata file
