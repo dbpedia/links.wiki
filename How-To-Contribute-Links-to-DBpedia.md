@@ -54,12 +54,12 @@ Within in folder mentioned in 2. please adhere to the following structure:
 * `metadata.ttl` - a metadata linkset file
 * `README.md` - a brief description of the linkset
 * `scripts/` - (optional) a folder containing a script that produces a linkset
-* `name_links.net` or `name_links.nt.bz2` - (optional) a file containing the links
+* `<name>_links.nt` or `<name>_links.nt.bz2` - (optional) a file containing the links
 * `patches/` - (optional) a folder containing patches including whitelists and / or blacklists of links
 
 # Conventions
 
-Please adhere to the here described conventions for your contributions.
+Please adhere to the conventions here described for your contributions.
 
 ## README.md
 The `README.md` file is very important and should document, who created the links and how the links were created. 
