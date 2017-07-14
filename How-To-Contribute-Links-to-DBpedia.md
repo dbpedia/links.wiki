@@ -46,7 +46,7 @@ Please do a GitHub pull request to allow us to check your contribution.
     * a **patch** which provides all needed update information
       * e.g., as the patch.ttl file under the [patch1 directory](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/patches/patch1) of the [data.camera.it entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/)
     * an XML configuration file for SILK or LIMES
-      *  e.g., SILK examples take a look at [link specs](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/www.geonames.org/link-specs) of the [geonames entry] (https://github.com/dbpedia/links/tree/master/links/dbpedia.org/www.geonames.org)
+      *  e.g., SILK examples take a look at [link specs](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/www.geonames.org/link-specs) of the [geonames entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/www.geonames.org/)
   
     * the links file is submitted with the contribution. 
        * e.g., as in the [metadata file](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu/metadata.ttl) of the [EUNIS entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu)
