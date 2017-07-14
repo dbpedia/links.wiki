@@ -94,7 +94,7 @@ Here is a detailed **example**:
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/ > .
 ```
 
-## <name>_links.nt
+## \<name\>_links.nt
 If you just have the link file, you can submit it to the appropriate folder. The file must:
 * be in [N-Triples format](http://www.w3.org/TR/n-triples/)
 * have the DBpedia IRI as **subject**
