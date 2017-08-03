@@ -121,7 +121,7 @@ If you just have the link file, you can submit it to the appropriate folder. The
 ##link-specs/
 You can submit XML configurations for SILK or LIMES, for SILK examples take a look at [www.geonames.org/link-specs](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/www.geonames.org/link-specs)
 
-##scripts/
+## scripts/
 This folder should contain a simple script that generates the link file. We are using command-line linux in order to run it. Therefore **bash** would be greatly preferred.
 
 Furthermore, if your linkset generation needs to download more the 1GB of data, please contact the maintainer.
@@ -174,7 +174,7 @@ native2ascii -encoding UTF-8 -reverse organisation_links_ascii.nt ../organisatio
 rm organisation_links_ascii.nt
 ```
 
-##patches/
+## patches/
 A patch can be the removal of invalid triples or the introduction of new triples. You can contribute such updates by providing a so-called ”patch” within the `patches/` folder:
 * each patch should be described with a simple metadata description file
 * provide whitelist and a blacklist dump file in the N-Triples format
@@ -216,7 +216,7 @@ repo:MyPatch a pro:Patch ;
         prv:performedAt "2016-04-20T21:32:52"^^xsd:dateTime  ] .
 ```
 
-##Submission of alternate classifications
+## Submission of alternate classifications
 
 Submit the N-Triples file compressed as bzip2 to the types folder. 
 
