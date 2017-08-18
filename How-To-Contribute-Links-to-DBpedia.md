@@ -37,38 +37,38 @@ Please do a GitHub pull request to allow us to check your contribution.
     * `lobid.org` - `links/xxx.dbpedia.org/de/lobid.org`
 3. Submit the links. Please note that in this repo you can submit in one of the following ways:
 
-    * [RECOMMENDED] a download link to a dump with the links 
-      * **N-Triples**, **one** triple per line, DBpedia URL as **subject**. You can use bzip2 or gz2 compression. 
-      * The link should be provided in the **metadata** file as `ntriplefilelocation`
-      * Multiple download links can be provided 
-      * Updates: all ntriplefilelocations are updated based on the last-modified header 
-      * Example [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/amsterdammuseum/metadata.ttl 
+* [RECOMMENDED] a download link to a dump with the links 
+  * **N-Triples**, **one** triple per line, DBpedia URL as **subject**. You can use bzip2 or gz2 compression. 
+  * The link should be provided in metadata.ttl file as `ntriplefilelocation`
+  * Multiple download links can be provided 
+  * Updates: all ntriplefilelocations are updated based on the last-modified header 
+  * Example [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/amsterdammuseum/metadata.ttl 
 ) of the [Amsterdam Museum](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/amsteramsterdammuseum/) 
 
-    * [RECOMMENDED] a SPARQL endpoint from where they can be retrieved. In this scenario, the user should provide a SPARQL endpoint and one or several **CONSTRUCT** queries within the metadata file
-      * DBpedia URL as **subject**
-      * Updates: SPARQL results are cached for daily builds and refreshed every 7 days per default, please use `dbp:updateFrequencyInDays` to change the frequency. 
-      * Example [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/metadata.ttl) of the [data.camera.it entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/)
+* [RECOMMENDED] a SPARQL endpoint from where they can be retrieved. In this scenario, the user should provide a SPARQL endpoint and one or several **CONSTRUCT** queries within the metadata file
+  * DBpedia URL as **subject**
+  * Updates: SPARQL results are cached for daily builds and refreshed every 7 days per default, please use `dbp:updateFrequencyInDays` to change the frequency. 
+  * Example [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/metadata.ttl) of the [data.camera.it entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/)
 
-    * [RECOMMENDED] a script which is used to re-generate the linkset (a script will usually download and unpack the files, but in some cases a script could implement a more advanced logic for generation of the links. 
-      * Parameters: The script has to take the outputfile as the first parameter, this allows us to call it in a way that we can find the output and integrate it.
-      * Outputfile should have DBpedia URL as **subject**
-      * Updates: Scripts are run every 7 days unless otherwise stated in the `dbp:updateFrequencyInDays` property
-      * We only implemented a call to **bash** scripts at the moment. However, you can run java or python from this bash script. 
-      * Example in the [scripts directory](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/gadm.geovocab.org/scripts) of the [GADM entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/gadm.geovocab.org) 
+* [RECOMMENDED] a script which is used to re-generate the linkset (a script will usually download and unpack the files, but in some cases a script could implement a more advanced logic for generation of the links. 
+  * Parameters: The script has to take the outputfile as the first parameter, this allows us to call it in a way that we can find the output and integrate it.
+  * Outputfile should have DBpedia URL as **subject**
+  * Updates: Scripts are run every 7 days unless otherwise stated in the `dbp:updateFrequencyInDays` property
+  * We only implemented a call to **bash** scripts at the moment. However, you can run java or python from this bash script. 
+  * Example in the [scripts directory](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/gadm.geovocab.org/scripts) of the [GADM entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/gadm.geovocab.org) 
 
-  * [NOT WORKING AT THE MOMENT] an XML configuration file for [SILK](http://silkframework.org/) or [LIMES](http://aksw.org/Projects/LIMES.html)
-    *  for SILK examples take a look at [link specs](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/www.geonames.org/link-specs) of the [geonames entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/www.geonames.org/)
+* [NOT WORKING AT THE MOMENT] an XML configuration file for [SILK](http://silkframework.org/) or [LIMES](http://aksw.org/Projects/LIMES.html)
+  *  for SILK examples take a look at [link specs](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/www.geonames.org/link-specs) of the [geonames entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/www.geonames.org/)
 
-  * [DISCOURAGED] the links file is submitted with the git commit in the contribution.
-    * Note that, if you provide a SPARQL enpoint and query and a static dump file, theses will be merged. 
-    * The filename should be provided in the metadata.ttl file as `dbp:ntriplefilelocation <fileame.nt>`
-    * Updates: updates via git commit by you only, As the links here are static, this form of contribution is *discouraged*   
-    * Example [metadata file](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu/metadata.ttl) of the [EUNIS entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu)
-    * you can also provide multiple linksets per contribution, see, e.g., the [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/www4.wiwiss.fu-berlin.de/metadata.ttl) of the [www4.wiwiss.fu-berlin.de entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/www4.wiwiss.fu-berlin.de/) 
+* [DISCOURAGED] the links file is submitted with the git commit in the contribution.
+  * Note that, if you provide a SPARQL enpoint and query and a static dump file, theses will be merged. 
+  * The filename should be provided in the metadata.ttl file as `dbp:ntriplefilelocation <fileame.nt>`
+  * Updates: updates via git commit by you only, As the links here are static, this form of contribution is *discouraged*   
+  * Example [metadata file](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu/metadata.ttl) of the [EUNIS entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/eunis.eea.europa.eu)
+  * you can also provide multiple linksets per contribution, see, e.g., the [metadata file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/www4.wiwiss.fu-berlin.de/metadata.ttl) of the [www4.wiwiss.fu-berlin.de entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/www4.wiwiss.fu-berlin.de/) 
 
-  *[NOT WORKING AT THE MOMENT] a **patch** which provides all needed update information
-      * e.g., as the patch.ttl file under the [patch1 directory](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/patches/patch1) of the [data.camera.it entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/)
+* [NOT WORKING AT THE MOMENT] a **patch** which provides all needed update information
+  * e.g., as the patch.ttl file under the [patch1 directory](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/patches/patch1) of the [data.camera.it entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/dati.camera.it/)
 
 ## Contribution Structure
 
