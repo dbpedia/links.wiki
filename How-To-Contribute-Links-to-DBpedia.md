@@ -57,7 +57,12 @@ Please do a GitHub pull request to allow us to check your contribution.
   * We only implemented a call to **bash** scripts at the moment. However, you can run java or python from this bash script. 
   * Example in the [scripts directory](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/gadm.geovocab.org/scripts) of the [GADM entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/gadm.geovocab.org) 
 
-* [NOT WORKING AT THE MOMENT] an XML configuration file for [SILK](http://silkframework.org/) or [LIMES](http://aksw.org/Projects/LIMES.html)
+* [RECOMMENDED] a configuration file (ttl or XML) for [LIMES](http://aksw.org/Projects/LIMES.html), a link discovery framework.
+  * Use DBpedia as the source datase
+  * Use `NT` as output formt
+  * The `Acceptance` codition is the one which determines which triples will be included in the repository 
+  * Example of [LIMES configuration file](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/airport/link-specs/airport-dbp-ldg.ttl) can be found in the `links-specs` directory of the [Airport entry](https://github.com/dbpedia/links/blob/master/links/dbpedia.org/airport)
+* [NOT WORKING AT THE MOMENT] an XML configuration file for [SILK](http://silkframework.org/) 
   *  for SILK examples take a look at [link specs](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/www.geonames.org/link-specs) of the [geonames entry](https://github.com/dbpedia/links/tree/master/links/dbpedia.org/www.geonames.org/)
 
 * [DISCOURAGED] the links file is submitted with the git commit in the contribution.
