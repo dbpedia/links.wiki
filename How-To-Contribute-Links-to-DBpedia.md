@@ -263,10 +263,10 @@ Submit the N-Triples file compressed as bzip2 to the types folder.
 For the full file you can go [here](https://github.com/dbpedia/links/blob/master/types/umbel.org/umbel_links.nt.bz2)
 
 # Automated process
-An automated process will release monthly all current links within the DBpedia-Links dataset. The releases can be found [here](http://downloads.dbpedia.org/links/) just the monthly release you want. 
 
-The script can be found [here](https://github.com/dbpedia/links/blob/master/tools/scripts/link-release.sh). Please note that the `origin` and `backup` folder path should be defined based on where the git repository is cloned into, as the origin and where the backups should be stored, as the backup. Also define the path for where the release should be placed public, this is done via a soft-link. 
+An automated process generates links for all entries in the DBpedia-links repository, using this [script](https://github.com/dbpedia/links/blob/master/makeSnapshot.sh).
 
-Furthermore if you want to execute the script over the `unclaimed` folder you can use the out-commented part of the script. 
+For entries, which use dynamic methods (SPARQL, script, LIMES), links are generated according to an update interval, which is either specified in the metadata or assigned a default value (seven days).
+For external dump files and static links we use a HEAD request to check their Last-Modified header, and update accordingly.
 
-If you want a custom release-cycle for the links you can configure a cronjob, otherwise it can be executed manually or placed within the `/etc/cron.monthly`, `/etc/cron.weekly` or `/etc/cron.daily` folder to run the script monthly, weekly or daily. 
+The script, which runs as a cronjob, generates a daily snapshot that captures the state of the linksets in the repository, as well as  [monthly releases](http://downloads.dbpedia.org/links/) 
